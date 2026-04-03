@@ -1,0 +1,34 @@
+# ── Secrets & credentials ──────────────────────────────────────────────────
+# ngrok authtoken
+ngrok.yml
+.env
+.env.local
+# local overrides (not committed)
+config/local.php
+# Local DB password — copy from config/database.example.php
+config/database.php
+
+# ── Encryption key ──────────────────────────────────────────────────────────
+# auto-generated AES-256 key (back up offline, never commit)
+storage/.keyfile
+
+# ── Runtime / locks ─────────────────────────────────────────────────────────
+storage/*.lock
+
+# ── Uploaded files ──────────────────────────────────────────────────────────
+storage/documents/
+storage/consents/
+storage/baa/
+public/uploads/**
+!public/uploads/.gitkeep
+
+# ── Logs ────────────────────────────────────────────────────────────────────
+*.log
+logs/
+
+# ── OS / editor noise ────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp

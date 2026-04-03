@@ -1,0 +1,11 @@
+Options -Indexes
+
+# Block direct web access to internal-only folders.
+# /public/ and /api/ are the only two entry points.
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    # Allow /rpm/public/ and /rpm/api/ — block everything else
+    RewriteCond %{REQUEST_URI} !^/rpm/public/
+    RewriteCond %{REQUEST_URI} !^/rpm/api/
+    RewriteRule ^ - [F,L]
+</IfModule>
